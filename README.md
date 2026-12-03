@@ -11,6 +11,6 @@ I bring a decade of frontline business and operations experience to data analyti
 &emsp;In this project, I explore how the prices of six essential commodities changed across selected cities and
 regencies in west Java, Indonesia, between 2021 and 2025. I also combine the commodity price data with regional minimum wage (UMK) data to get a better picture of how affordable these commodities are relative to people's earnings.
 
-#### • [Retail Store Analysis.](Retail-Store-Analysis)
+#### • [Retail Store Analysis.](https://github.com/Ali-Zaenal/Retail-Store-Analysis)
 
 &emsp;End-to-end data analysis project featuring data cleaning, growth tracking, and cohort retention analysis to uncover key business drivers.
